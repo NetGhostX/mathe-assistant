@@ -1,0 +1,49 @@
+{
+  "id": "03",
+  "title": "Komplexe Zahlen",
+  "intro": "Ein Werkzeug öffnet sich erst, wenn du die vorigen nachgewiesen hast.",
+  "lessons": [
+    {
+      "id": "3.1",
+      "title": "Warum komplexe Zahlen?",
+      "requires": []
+    },
+    {
+      "id": "3.2",
+      "title": "Algebraische Form",
+      "requires": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "Betrag und Argument",
+      "requires": [
+        "3.2"
+      ],
+      "spec": "3-3-betrag-und-argument"
+    },
+    {
+      "id": "3.4",
+      "title": "Polarform",
+      "requires": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "3.5",
+      "title": "Multiplizieren als Drehung",
+      "requires": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "3.6",
+      "title": "Potenzen und Wurzeln",
+      "requires": [
+        "3.4",
+        "3.5"
+      ]
+    }
+  ]
+}

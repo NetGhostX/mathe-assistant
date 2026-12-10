@@ -1,0 +1,40 @@
+{
+  "id": "hm1",
+  "title": "Mathe 1",
+  "subtitle": "FH Aachen",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Grundlagen"
+    },
+    {
+      "id": "02",
+      "title": "Funktionen"
+    },
+    {
+      "id": "03",
+      "title": "Komplexe Zahlen",
+      "file": "03-komplexe-zahlen"
+    },
+    {
+      "id": "04",
+      "title": "Folgen und Reihen"
+    },
+    {
+      "id": "05",
+      "title": "Grenzwerte, Stetigkeit"
+    },
+    {
+      "id": "06",
+      "title": "Differentiation"
+    },
+    {
+      "id": "07",
+      "title": "Integration"
+    },
+    {
+      "id": "08",
+      "title": "Vektoren, Matrizen"
+    }
+  ]
+}

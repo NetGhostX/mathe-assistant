@@ -1,0 +1,108 @@
+/*
+ * Hairline design tokens (Kelvi's design system), copied from the Hairline
+ * artifact's project/tokens.json. Change values there first, then here.
+ *
+ * App additions from "Hairline for Mathe-Assistant" (draft): breakpoints,
+ * rail width, top bar height, rings, hit target, maths scale, and --phi
+ * (the angle colour; cobalt in the draft, easy to swap to editorial-red).
+ *
+ * Themes: dark ("Deep Dark") is the default. `.invert-theme` flips a subtree
+ * to the other theme, for the one surface-inverse tile per screen.
+ */
+
+:root,
+:root[data-theme="dark"],
+:root[data-theme="light"] .invert-theme {
+  color-scheme: dark;
+  --canvas: #0b0b0c;
+  --surface: #141416;
+  --surface-raised: #1c1c1f;
+  --surface-sunken: #070708;
+  --surface-inverse: #f4f1ea;
+  --overlay: rgba(0, 0, 0, 0.64);
+  --ink: #f4f1ea;
+  --ink-secondary: #bdb9b1;
+  --ink-muted: #8f8b84;
+  --on-inverse: #121212;
+  --on-accent: #121212;
+  --line-subtle: #222225;
+  --line: #2c2c30;
+  --line-strong: #6c6962;
+  --focus: #7c9dff;
+  --focus-on-inverse: #2448d8;
+  --accent: #d4f23a;
+  --accent-soft: #2a300c;
+  --editorial-red: #ff6a50;
+  --cobalt: #7c9dff;
+  --success: #4cc887;
+  --success-soft: #0f2a1b;
+  --warning: #f0b347;
+  --warning-soft: #2e2208;
+  --danger: #ff6b5e;
+  --danger-soft: #331210;
+  --elev-1: 0 0 0 1px rgba(255, 255, 255, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --elev-3: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 16px 40px -16px rgba(0, 0, 0, 0.7);
+  --elev-4: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 32px 80px -24px rgba(0, 0, 0, 0.8);
+}
+
+:root[data-theme="light"],
+:root[data-theme="dark"] .invert-theme,
+:root:not([data-theme]) .invert-theme {
+  color-scheme: light;
+  --canvas: #f4f1ea;
+  --surface: #fbfaf7;
+  --surface-raised: #ffffff;
+  --surface-sunken: #ebe7de;
+  --surface-inverse: #141414;
+  --overlay: rgba(14, 14, 14, 0.44);
+  --ink: #121212;
+  --ink-secondary: #46443f;
+  --ink-muted: #68655e;
+  --on-inverse: #f4f1ea;
+  --on-accent: #121212;
+  --line-subtle: #e4e0d6;
+  --line: #d6d1c6;
+  --line-strong: #837e73;
+  --focus: #2448d8;
+  --focus-on-inverse: #9db4ff;
+  --accent: #d4f01e;
+  --accent-soft: #eef8b5;
+  --editorial-red: #c2321d;
+  --cobalt: #2448d8;
+  --success: #17703f;
+  --success-soft: #ddf0e3;
+  --warning: #94540a;
+  --warning-soft: #f7e8cf;
+  --danger: #b4231a;
+  --danger-soft: #f8dfdb;
+  --elev-1: 0 0 0 1px rgba(18, 18, 18, 0.06), 0 1px 2px rgba(18, 18, 18, 0.04);
+  --elev-3: 0 0 0 1px rgba(18, 18, 18, 0.08), 0 16px 40px -16px rgba(18, 18, 18, 0.2);
+  --elev-4: 0 0 0 1px rgba(18, 18, 18, 0.08), 0 32px 80px -24px rgba(18, 18, 18, 0.3);
+}
+
+:root {
+  /* angle φ in the lab and the scenes (open question: cobalt or editorial-red) */
+  --phi: var(--cobalt);
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --duration-press: 100ms;
+  --duration-fast: 160ms;
+  --duration-base: 200ms;
+  --duration-layout: 360ms;
+  --duration-reveal: 480ms;
+  --stagger: 60ms;
+
+  --rail-width: 280px;
+  --topbar-height: 56px;
+  --hit-target: 44px;
+  --math-scale: 1.1em;
+}
+
+@media (min-width: 143.75rem) {
+  :root {
+    --rail-width: 300px;
+  }
+}

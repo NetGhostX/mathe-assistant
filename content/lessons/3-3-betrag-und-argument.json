@@ -1,0 +1,479 @@
+{
+  "id": "3.3",
+  "chapter": "03",
+  "title": "Betrag und Argument",
+  "subtitle": "Wie lang, in welche Richtung.",
+  "requires": [
+    "3.2"
+  ],
+  "abilities": {
+    "verstehen": "Erklären, warum der Betrag von ${{main.z}}$ gleich ${{main.abs}}$ ist: Pythagoras am Pfeil von $0$ bis $({{main.a}}, {{main.b}})$.",
+    "anwenden": "Betrag und Argument einer neuen Zahl berechnen, zum Beispiel von ${{ex.z}}$.",
+    "auswaehlen": "Erkennen, dass eine Aufgabe Betrag oder Argument braucht, auch wenn sie es nicht sagt.",
+    "pruefen": "Ein Ergebnis auf einem zweiten Weg prüfen, zum Beispiel $|z|^2 = z \\cdot \\bar{z}$."
+  },
+  "facts": {
+    "main.a": {
+      "expr": "3",
+      "exact": "3",
+      "tex": "3",
+      "text": "3"
+    },
+    "main.b": {
+      "expr": "4",
+      "exact": "4",
+      "tex": "4",
+      "text": "4"
+    },
+    "main.z": {
+      "expr": "3 + 4*I",
+      "exact": "3 + 4*I",
+      "tex": "3 + 4i",
+      "text": "3 + 4i"
+    },
+    "main.a2": {
+      "expr": "3**2",
+      "exact": "9",
+      "tex": "9",
+      "text": "9"
+    },
+    "main.b2": {
+      "expr": "4**2",
+      "exact": "16",
+      "tex": "16",
+      "text": "16"
+    },
+    "main.sumsq": {
+      "expr": "3**2 + 4**2",
+      "exact": "25",
+      "tex": "25",
+      "text": "25"
+    },
+    "main.abs": {
+      "expr": "Abs(3 + 4*I)",
+      "exact": "5",
+      "tex": "5",
+      "text": "5"
+    },
+    "main.arg_deg": {
+      "expr": "deg(atan2(4, 3))",
+      "approx": "53,13"
+    },
+    "main.arg_rad": {
+      "expr": "atan2(4, 3)",
+      "approx": "0,927"
+    },
+    "main.isq_inner": {
+      "expr": "3**2 + (4*I)**2",
+      "exact": "-7",
+      "tex": "-7",
+      "text": "−7"
+    },
+    "ex.a": {
+      "expr": "-1",
+      "exact": "-1",
+      "tex": "-1",
+      "text": "−1"
+    },
+    "ex.b": {
+      "expr": "1",
+      "exact": "1",
+      "tex": "1",
+      "text": "1"
+    },
+    "ex.z": {
+      "expr": "-1 + I",
+      "exact": "-1 + I",
+      "tex": "-1 + i",
+      "text": "−1 + i"
+    },
+    "ex.sumsq": {
+      "expr": "(-1)**2 + 1**2",
+      "exact": "2",
+      "tex": "2",
+      "text": "2"
+    },
+    "ex.abs": {
+      "expr": "Abs(-1 + I)",
+      "exact": "sqrt(2)",
+      "tex": "\\sqrt{2}",
+      "text": "√2"
+    },
+    "ex.abs_approx": {
+      "expr": "Abs(-1 + I)",
+      "approx": "1,414"
+    },
+    "ex.arg_deg": {
+      "expr": "deg(atan2(1, -1))",
+      "exact": "135",
+      "tex": "135^\\circ",
+      "text": "135°"
+    },
+    "ex.arg_rad": {
+      "expr": "atan2(1, -1)",
+      "exact": "3*pi/4",
+      "tex": "\\frac{3\\pi}{4}",
+      "text": "3π/4"
+    },
+    "ex.arctan_deg": {
+      "expr": "deg(atan(1 / -1))",
+      "exact": "-45",
+      "tex": "-45^\\circ",
+      "text": "−45°"
+    },
+    "ex.isq_abs": {
+      "expr": "sqrt((-1)**2 + (1*I)**2)",
+      "exact": "0",
+      "tex": "0",
+      "text": "0"
+    }
+  },
+  "video": {
+    "totalSeconds": 372,
+    "chapters": [
+      {
+        "id": "frage",
+        "title": "Die Frage",
+        "seconds": 48,
+        "scene": "frage",
+        "headline": "Wie weit ist ${{main.z}}$ von $0$ weg?",
+        "board": [],
+        "narration": [
+          {
+            "at": 0,
+            "text": "Wie weit ist {{main.z}} vom Ursprung entfernt?"
+          },
+          {
+            "at": 9,
+            "text": "Bei einer reellen Zahl ist das leicht: 3 liegt 3 Schritte von 0 weg."
+          },
+          {
+            "at": 20,
+            "text": "Aber {{main.z}} liegt nicht auf dem Zahlenstrahl."
+          },
+          {
+            "at": 30,
+            "text": "Sie hat einen Realteil und einen Imaginärteil, also zwei Richtungen."
+          },
+          {
+            "at": 40,
+            "text": "Dafür brauchen wir eine Ebene."
+          }
+        ]
+      },
+      {
+        "id": "ebene",
+        "title": "Die komplexe Ebene",
+        "seconds": 82,
+        "scene": "ebene",
+        "headline": "Jede komplexe Zahl ist ein Punkt.",
+        "board": [
+          {
+            "at": 56,
+            "tex": "z = {{main.z}} \\;\\leftrightarrow\\; ({{main.a}},\\, {{main.b}})"
+          }
+        ],
+        "narration": [
+          {
+            "at": 0,
+            "text": "Die waagerechte Achse ist die reelle Achse, kurz Re."
+          },
+          {
+            "at": 14,
+            "text": "Die senkrechte Achse ist die imaginäre Achse, kurz Im."
+          },
+          {
+            "at": 28,
+            "text": "Für {{main.z}} gehst du {{main.a}} nach rechts."
+          },
+          {
+            "at": 42,
+            "text": "Dann gehst du {{main.b}} nach oben."
+          },
+          {
+            "at": 56,
+            "text": "Dort liegt der Punkt ({{main.a}}, {{main.b}})."
+          },
+          {
+            "at": 68,
+            "text": "Jede komplexe Zahl ist so ein Punkt, und der Pfeil vom Ursprung zeigt auf ihn."
+          }
+        ]
+      },
+      {
+        "id": "betrag",
+        "title": "Betrag und Richtung",
+        "seconds": 90,
+        "scene": "betrag",
+        "headline": "Länge und Richtung.",
+        "board": [
+          {
+            "at": 16,
+            "tex": "|z|^2 = {{main.a}}^2 + {{main.b}}^2 = {{main.a2}} + {{main.b2}} = {{main.sumsq}}"
+          },
+          {
+            "at": 32,
+            "tex": "|z| = \\sqrt{ {{main.sumsq}} } = {{main.abs}}"
+          },
+          {
+            "at": 64,
+            "tex": "\\varphi = \\operatorname{atan2}({{main.b}}, {{main.a}}) \\approx {{main.arg_deg}}^\\circ \\approx {{main.arg_rad}}"
+          }
+        ],
+        "narration": [
+          {
+            "at": 0,
+            "text": "Der Pfeil, die {{main.a}} nach rechts und die {{main.b}} nach oben bilden ein rechtwinkliges Dreieck."
+          },
+          {
+            "at": 16,
+            "text": "Nach Pythagoras gilt: Pfeillänge zum Quadrat ist {{main.a2}} plus {{main.b2}}, also {{main.sumsq}}."
+          },
+          {
+            "at": 32,
+            "text": "Die Wurzel aus {{main.sumsq}} ist {{main.abs}}. Diese Länge heißt Betrag."
+          },
+          {
+            "at": 48,
+            "text": "Der Winkel zwischen der positiven reellen Achse und dem Pfeil heißt Argument."
+          },
+          {
+            "at": 64,
+            "text": "Hier ist er etwa {{main.arg_deg}} Grad, das sind etwa {{main.arg_rad}} im Bogenmaß."
+          },
+          {
+            "at": 78,
+            "text": "Länge und Richtung zusammen legen den Punkt genau fest."
+          }
+        ]
+      },
+      {
+        "id": "einsatz",
+        "title": "Wann du es einsetzt",
+        "seconds": 92,
+        "scene": "signale",
+        "headline": "Woran du es erkennst.",
+        "board": [],
+        "narration": [
+          {
+            "at": 0,
+            "text": "In der Klausur steht selten: Berechne den Betrag. Achte auf diese Signale."
+          },
+          {
+            "at": 16,
+            "text": "Gefragt ist der Abstand zwischen zwei komplexen Zahlen. Dann rechnest du den Betrag der Differenz."
+          },
+          {
+            "at": 36,
+            "text": "Eine Zahl soll um einen Winkel gedreht werden. Dann addierst du Argumente."
+          },
+          {
+            "at": 54,
+            "text": "Eine hohe Potenz wie (1 + i) hoch 8. Dann potenzierst du den Betrag und vervielfachst den Winkel."
+          },
+          {
+            "at": 74,
+            "text": "Eine Menge wie Betrag von z minus 2 kleiner gleich 1. Das ist eine Kreisscheibe um 2 mit Radius 1."
+          }
+        ]
+      },
+      {
+        "id": "beispiel",
+        "title": "Rechenbeispiel",
+        "seconds": 60,
+        "scene": "beispiel",
+        "headline": "Rechenbeispiel: $z = {{ex.z}}$",
+        "board": [
+          {
+            "at": 12,
+            "tex": "|z| = \\sqrt{(-1)^2 + 1^2} = {{ex.abs}} \\approx {{ex.abs_approx}}"
+          },
+          {
+            "at": 26,
+            "tex": "\\arctan\\left(\\frac{1}{-1}\\right) = {{ex.arctan_deg}}",
+            "wrong": true
+          },
+          {
+            "at": 40,
+            "tex": "\\varphi = \\operatorname{atan2}(1, -1) = {{ex.arg_deg}} = {{ex.arg_rad}}"
+          }
+        ],
+        "narration": [
+          {
+            "at": 0,
+            "text": "Jetzt {{ex.z}}. Der Punkt liegt links oben, im 2. Quadranten."
+          },
+          {
+            "at": 12,
+            "text": "Betrag: Wurzel aus {{ex.sumsq}}, also {{ex.abs}}, etwa {{ex.abs_approx}}."
+          },
+          {
+            "at": 26,
+            "text": "Vorsicht: arctan von b durch a ergibt {{ex.arctan_deg}}. Dieser Pfeil zeigt nach rechts unten."
+          },
+          {
+            "at": 40,
+            "text": "Unser Punkt liegt aber links oben. Richtig ist {{ex.arg_deg}}, also {{ex.arg_rad}}."
+          },
+          {
+            "at": 52,
+            "text": "Prüfe immer den Quadranten."
+          }
+        ]
+      }
+    ]
+  },
+  "notes": {
+    "kicker": "Erst das Beispiel, dann die Regel",
+    "headline": [
+      "Ein Pfeil hat eine Länge",
+      "und eine Richtung."
+    ],
+    "intro": "Nimm $z = {{main.z}}$. Gehe {{main.a}} nach rechts und {{main.b}} nach oben. Der Pfeil vom Ursprung bis dorthin ist die Hypotenuse eines rechtwinkligen Dreiecks mit den Seiten {{main.a}} und {{main.b}}. Nach Pythagoras ist er genau **{{main.abs}}** lang. Diese Länge heißt **Betrag**, der Winkel heißt **Argument**.",
+    "formulas": [
+      {
+        "label": "Zahl",
+        "tex": "z = a + bi"
+      },
+      {
+        "label": "Betrag",
+        "tex": "|z| = \\sqrt{a^2 + b^2}",
+        "sympy": "sqrt(a**2 + b**2)",
+        "checks": "main.abs"
+      },
+      {
+        "label": "Argument",
+        "tex": "\\varphi = \\operatorname{atan2}(b, a)",
+        "sympy": "deg(atan2(b, a))",
+        "checks": "main.arg_deg"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Ablesen",
+        "tex": "a = {{main.a}},\\; b = {{main.b}}"
+      },
+      {
+        "title": "Quadrieren und addieren",
+        "tex": "a^2 + b^2 = 3^2 + 4^2 = 9 + 16 = {{main.sumsq}}"
+      },
+      {
+        "title": "Wurzel ziehen",
+        "tex": "|z| = \\sqrt{ {{main.sumsq}} } = {{main.abs}}"
+      },
+      {
+        "title": "Quadrant prüfen",
+        "tex": "a > 0,\\; b > 0 \\;\\Rightarrow\\; \\text{1. Quadrant}"
+      },
+      {
+        "title": "Winkel bestimmen",
+        "tex": "\\varphi = \\operatorname{atan2}({{main.b}}, {{main.a}}) \\approx {{main.arg_deg}}^\\circ \\approx {{main.arg_rad}}"
+      }
+    ],
+    "signals": [
+      {
+        "signal": "Gefragt ist der Abstand zwischen zwei komplexen Zahlen",
+        "tool": "$|z - w|$"
+      },
+      {
+        "signal": "Eine Zahl soll um einen Winkel gedreht werden",
+        "tool": "Argumente addieren"
+      },
+      {
+        "signal": "Eine hohe Potenz wie $(1 + i)^8$",
+        "tool": "Beträge potenzieren, Winkel vervielfachen"
+      },
+      {
+        "signal": "Eine Menge wie $|z - 2| \\le 1$ soll gezeichnet werden",
+        "tool": "Kreisscheibe um $2$ mit Radius $1$"
+      }
+    ],
+    "mistakes": [
+      {
+        "title": "arctan(b/a) ohne Quadrant",
+        "example": "z = {{ex.z}}",
+        "tex": "\\arctan\\left(\\frac{1}{-1}\\right) = \\arctan(-1) = {{ex.arctan_deg}}",
+        "text": "Der Punkt liegt links oben, im 2. Quadranten. Richtig ist {{ex.arg_deg}}. atan2 prüft das für dich."
+      },
+      {
+        "title": "i mit quadrieren",
+        "example": "z = {{main.z}}",
+        "tex": "\\sqrt{3^2 + (4i)^2} = \\sqrt{9 - 16}",
+        "text": "In die Formel kommt nur $b = {{main.b}}$, ohne $i$. Der Betrag ist immer eine reelle Zahl $\\ge 0$."
+      }
+    ]
+  },
+  "lab": {
+    "range": 5,
+    "start": {
+      "a": 3,
+      "b": 4
+    },
+    "presets": [
+      {
+        "a": 3,
+        "b": 4
+      },
+      {
+        "a": -1,
+        "b": 1
+      },
+      {
+        "a": -2,
+        "b": -2
+      },
+      {
+        "a": 0,
+        "b": 5
+      },
+      {
+        "a": -4,
+        "b": 0
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "3.3-anwenden-1",
+      "ability": "anwenden",
+      "level": 1,
+      "z": {
+        "a": -1,
+        "b": 1
+      },
+      "prompt": "Berechne Betrag und Argument von $z = {{ex.z}}$.",
+      "fields": [
+        {
+          "id": "abs",
+          "label": "|z| =",
+          "placeholder": "z. B. 1,414 oder √2",
+          "kind": "number",
+          "answer": "ex.abs",
+          "mistakes": [
+            {
+              "value": "ex.isq_abs",
+              "feedback": "Du hast das $i$ mit quadriert: $\\sqrt{(-1)^2 + (1i)^2} = \\sqrt{1 - 1} = 0$. In die Formel kommt nur $b = {{ex.b}}$, ohne $i$."
+            },
+            {
+              "value": "ex.sumsq",
+              "feedback": "Das ist $a^2 + b^2 = (-1)^2 + 1^2 = {{ex.sumsq}}$. Der Betrag ist die Wurzel daraus: $\\sqrt{ {{ex.sumsq}} }$."
+            }
+          ]
+        },
+        {
+          "id": "arg",
+          "label": "φ in Grad =",
+          "placeholder": "z. B. 90",
+          "kind": "angle",
+          "answer": "ex.arg_deg",
+          "mistakes": [
+            {
+              "value": "ex.arctan_deg",
+              "feedback": "${{ex.arctan_deg}}$ ist $\\arctan(b/a)$. Der Punkt liegt aber links oben, im 2. Quadranten. Nimm atan2 oder addiere $180^\\circ$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
